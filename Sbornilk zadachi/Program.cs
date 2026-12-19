@@ -13,7 +13,7 @@ namespace Sbornik_zadachi
     {
         public static void Main(string[] args)
         {
-            Task024.Run();
+            Task031.Run();
         }
     }
 }

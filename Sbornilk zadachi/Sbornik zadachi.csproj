@@ -70,6 +70,9 @@
     <Compile Include="03_Linear_Algorithms\Task022.cs" />
     <Compile Include="03_Linear_Algorithms\Task023.cs" />
     <Compile Include="03_Linear_Algorithms\Task024.cs" />
+    <Compile Include="03_Linear_Algorithms\Task029.cs" />
+    <Compile Include="03_Linear_Algorithms\Task030.cs" />
+    <Compile Include="03_Linear_Algorithms\Task031.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
