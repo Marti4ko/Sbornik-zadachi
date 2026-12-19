@@ -59,21 +59,25 @@
     <Compile Include="03_Linear_Algorithms\Task011.cs" />
     <Compile Include="03_Linear_Algorithms\Task012.cs" />
     <Compile Include="03_Linear_Algorithms\Task013.cs" />
+    <Compile Include="03_Linear_Algorithms\Task014.cs" />
+    <Compile Include="03_Linear_Algorithms\Task015.cs" />
+    <Compile Include="03_Linear_Algorithms\Task016.cs" />
+    <Compile Include="03_Linear_Algorithms\Task017.cs" />
+    <Compile Include="03_Linear_Algorithms\Task018.cs" />
+    <Compile Include="03_Linear_Algorithms\Task019.cs" />
+    <Compile Include="03_Linear_Algorithms\Task020.cs" />
+    <Compile Include="03_Linear_Algorithms\Task021.cs" />
+    <Compile Include="03_Linear_Algorithms\Task022.cs" />
+    <Compile Include="03_Linear_Algorithms\Task023.cs" />
+    <Compile Include="03_Linear_Algorithms\Task024.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="Task01.cs" />
-    <Compile Include="Task02.cs" />
-    <Compile Include="Task03.cs" />
-    <Compile Include="Task04.cs" />
-    <Compile Include="Task05.cs" />
-    <Compile Include="Task06.cs" />
-    <Compile Include="Task07.cs" />
-    <Compile Include="Task08.cs" />
-    <Compile Include="Task09.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
-  <ItemGroup />
+  <ItemGroup>
+    <Folder Include="03_Linear_Algorithms\Sketches\" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
